@@ -1,7 +1,7 @@
 {
   "id": "grafana-tempo",
-  "recipe": "grafana-tempo-v1",
-  "version": "3.1.1.1",
+  "recipe": "grafana-tempo-v2",
+  "version": "3.1.1.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-grafana-tempo#readme",
   "official": "https://github.com/grafana/tempo",
@@ -13,21 +13,21 @@
       "auth": "Grafana Labs",
       "descript": "Receive OpenTelemetry traces and query application requests from your NAS.",
       "important": "Use port 3200 for queries and ports 4317 or 4318 for OTLP on a trusted network.",
-      "release_note": "Initial TOS release for Grafana Tempo 3.1.1."
+      "release_note": "Run services and initial setup as non-root users."
     },
     "zh-cn": {
       "name": "Grafana Tempo",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上接收 OpenTelemetry 链路数据，查询跨服务的应用请求。",
       "important": "请在可信网络内使用 3200 端口查询，并通过 4317 或 4318 端口发送 OTLP 数据。",
-      "release_note": "首次发布 Grafana Tempo 3.1.1 的 TOS 安装包。"
+      "release_note": "使用非 root 用户运行服务及初始化。"
     },
     "zh-hk": {
       "name": "Grafana Tempo",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上接收 OpenTelemetry 追蹤資料，查詢跨服務的應用程式請求。",
       "important": "請在受信任的網絡內使用連接埠 3200 查詢，並透過 4317 或 4318 傳送 OTLP 資料。",
-      "release_note": "首次發佈 Grafana Tempo 3.1.1 的 TOS 安裝套件。"
+      "release_note": "使用非 root 使用者執行服務與初始化。"
     }
   }
 }

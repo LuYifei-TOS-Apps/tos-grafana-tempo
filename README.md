@@ -12,4 +12,4 @@ Grafana Tempo 接收 OpenTelemetry 链路数据，并支持按 Trace ID 或 Trac
 
 Tempo 以单实例模式运行并使用本地存储。链路块和写入日志位于容器内 `/data/tempo`。停止应用后，备份 Docker 管理器中与 `/data` 对应的宿主挂载源，并保留权限。
 
-[安装包与 SHA-256 校验文件](https://github.com/LuYifei-TOS-Apps/tos-grafana-tempo/releases) · [上游项目](https://github.com/grafana/tempo)
+[安装包与 SHA-256 校验文件](https://github.com/LuYifei-TOS-Apps/tos-grafana-tempo/releases) · [上游项目](https://github.com/grafana/tempo) · [隐私政策](PRIVACY.md)
